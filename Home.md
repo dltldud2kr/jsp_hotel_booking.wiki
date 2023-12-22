@@ -23,7 +23,7 @@
 # Room
 
 
-## Reserv Cal
+## Cal
 
 ![Cal](https://github.com/dltldud2kr/jsp_hotel_booking/assets/105353307/93200697-bafa-43da-be87-b9485c41433e)
 
