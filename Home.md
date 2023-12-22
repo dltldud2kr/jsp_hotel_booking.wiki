@@ -6,7 +6,7 @@
 ## Main
 
 
-**Main First**
+## Main First
 
 ![메인페이지1](https://github.com/dltldud2kr/jsp_hotel_booking/assets/105353307/106cabe1-5b7b-4970-bc97-9f3d488891dc)
 
